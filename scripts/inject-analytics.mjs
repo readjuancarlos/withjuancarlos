@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
 const files = [
   "index.html",
@@ -53,6 +53,29 @@ for (const file of files) {
     process.exit(1);
   }
   writeFileSync(file, html.replace(snippet, tag));
+}
+
+const outputEntries = [
+  "index.html",
+  "styles.css",
+  "script.js",
+  "favicon.ico",
+  "favicon-32.png",
+  "apple-touch-icon.png",
+  "images",
+  "find-my-area",
+  "join",
+  "press",
+  "privacy",
+  "terms",
+  "updates",
+  "welcome",
+];
+
+rmSync("public", { recursive: true, force: true });
+mkdirSync("public");
+for (const entry of outputEntries) {
+  cpSync(entry, `public/${entry}`, { recursive: true });
 }
 
 console.log(`Vercel Web Analytics script: ${scriptSrc}`);
