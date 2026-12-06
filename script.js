@@ -228,3 +228,51 @@ if (openers.length && typeof HTMLDialogElement === "function") {
     });
   });
 }
+
+// About page: highlight the section you're reading in the "On this page" rail.
+const aboutJump = document.querySelector(".about-jump");
+
+if (aboutJump && "IntersectionObserver" in window) {
+  const links = [...aboutJump.querySelectorAll("a[href^='#']")];
+  const pairs = links
+    .map((link) => ({ link, section: document.getElementById(link.getAttribute("href").slice(1)) }))
+    .filter((pair) => pair.section);
+
+  let current = null;
+  const setActive = (activeLink) => {
+    if (activeLink === current) return;
+    current = activeLink;
+    links.forEach((link) => {
+      if (link === activeLink) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+
+    // On small screens the bar scrolls sideways; keep the active link visible.
+    const inner = aboutJump.querySelector(".about-jump__inner");
+    if (activeLink && inner && inner.scrollWidth > inner.clientWidth) {
+      const left = activeLink.offsetLeft - inner.clientWidth / 2 + activeLink.clientWidth / 2;
+      inner.scrollTo({ left, behavior: "smooth" });
+    }
+  };
+
+  const update = () => {
+    // Active section = the last one (in page order) whose top has crossed the reading line.
+    const line = window.innerHeight * 0.35;
+    let active = null;
+    pairs.forEach(({ link, section }) => {
+      if (section.getBoundingClientRect().top <= line) active = link;
+    });
+    setActive(active);
+  };
+
+  // Tuck the rail away when the footer comes into view.
+  const footer = document.querySelector(".site-footer");
+  if (footer) {
+    new IntersectionObserver((entries) => {
+      entries.forEach((entry) => aboutJump.classList.toggle("is-hidden", entry.isIntersecting));
+    }).observe(footer);
+  }
+
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+}
