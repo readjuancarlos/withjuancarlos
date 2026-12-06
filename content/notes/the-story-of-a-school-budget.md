@@ -3,7 +3,7 @@ title: "The Story of a School Budget"
 date: 2026-12-06
 description: "How school revenue, staff commitments, program funding and reserves connect to the support we can sustain for our kids."
 tags: [Budget, Explainer]
-image: /images/notes/school-budget-80-percent.png
+image: /images/notes/school-budget-80-percent-navy.png
 imageAlt: "About 80 percent of most school districts’ operating budgets supports personnel. General estimate, not MUSD data."
 ---
 
