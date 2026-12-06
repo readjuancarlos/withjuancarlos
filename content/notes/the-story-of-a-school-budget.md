@@ -3,8 +3,8 @@ title: "The Story of a School Budget"
 date: 2026-12-06
 description: "How school revenue, staff commitments, program funding and reserves connect to the support we can sustain for our kids."
 tags: [Budget, Explainer]
-image: /images/notes/school-budget-80-percent-navy.png
-imageAlt: "About 80 percent of most school districts’ operating budgets supports personnel. General estimate, not MUSD data."
+shareImage: /images/share-trustee-elect.png
+shareImageAlt: "Juan Carlos Pineiro, School Board Trustee-Elect, Morongo Unified School District Area 5"
 ---
 
 A school budget tells us what we can sustain for our kids. To understand it, we have to look beyond the total dollars coming in and ask what those dollars are already committed to doing. That was a central lesson I took from *Small District Budgets, Big Board Responsibilities* at the CSBA Annual Education Conference.
@@ -16,6 +16,8 @@ I manage budgets in my professional life. As a parent, I also know that a spread
 School districts receive state, federal and local revenue. Within the general fund, some resources are restricted to particular purposes. Others allow broader local choices. But broader choices do not mean those dollars are sitting around uncommitted.
 
 Schools depend on people. A [February 2026 Assembly budget agenda](https://abgt.assembly.ca.gov/system/files/2026-02/feb-24-agenda-final.pdf#page=4) describes personnel as roughly 80 percent of most districts’ operating budgets. That is general context, not a figure I am assigning to Morongo Unified. Those dollars support teachers, classroom aides, counselors and the other employees who make schools work.
+
+![About 80 percent of most school districts’ operating budgets supports personnel. General estimate, not MUSD data.](/images/notes/school-budget-80-percent-navy.png)
 
 That makes employee agreements an important part of understanding the budget. A salary percentage alone cannot explain an agreement’s cost. Benefits, staffing provisions, class sizes, effective dates and retroactive pay can all matter.
 

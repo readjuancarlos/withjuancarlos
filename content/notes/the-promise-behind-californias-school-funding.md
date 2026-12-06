@@ -3,8 +3,8 @@ title: "The Promise Behind California’s School Funding"
 date: 2026-12-06
 description: "How funding equity, Proposition 13 and Proposition 98 shaped California schools, and why that history matters for Morongo families."
 tags: [School Funding, Explainer]
-image: /images/notes/school-funding-history-timeline-navy.png
-imageAlt: "School funding milestones: equalization in the 1970s, Proposition 13 in 1978 and Proposition 98 in 1988."
+shareImage: /images/share-trustee-elect.png
+shareImageAlt: "Juan Carlos Pineiro, School Board Trustee-Elect, Morongo Unified School District Area 5"
 ---
 
 Why does a decision in Sacramento matter so much to a classroom in Joshua Tree? California’s school funding system grew out of a long argument about fairness, taxes and the responsibility we share for public education. Learning that history at the CSBA Annual Education Conference helped me see today’s budget conversations more clearly.
@@ -30,6 +30,8 @@ In 1988, voters approved Proposition 98. It established a constitutional minimum
 The guarantee is not a fixed annual check. Its formulas respond to factors including state revenue, attendance and personal income. Proposition 111 added another funding test in 1990. The [LAO’s historical review](https://www.lao.ca.gov/Publications/Report/3526) explains how those rules developed.
 
 The distinction I keep coming back to is this: **a funding floor does not tell us whether every student has enough support.** Separate rules distribute funding among districts. Knowing the statewide minimum still leaves questions about local resources, services and needs.
+
+![School funding milestones: equalization in the 1970s, Proposition 13 in 1978 and Proposition 98 in 1988.](/images/notes/school-funding-history-timeline-navy.png)
 
 ## Bring the conversation home
 
