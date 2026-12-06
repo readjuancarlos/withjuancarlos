@@ -8,6 +8,7 @@ import { analyticsTag, scriptSrc } from "./lib/analytics.mjs";
 
 const pages = [
   "index.html",
+  "about/index.html",
   "find-my-area/index.html",
   "join/index.html",
   "press/index.html",
@@ -25,6 +26,7 @@ const outputEntries = [
   "favicon-32.png",
   "apple-touch-icon.png",
   "images",
+  "about",
   "find-my-area",
   "join",
   "press",
