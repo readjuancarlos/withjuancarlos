@@ -120,7 +120,7 @@ Everything between the two `---` lines. Each field goes on its own line.
 | Field | Required | Rules |
 | --- | --- | --- |
 | `title` | Yes | **Title Case.** Always in "double quotes". Under 70 characters. Specific and plain, not clickbait. If the title contains a colon, the quotes are what keep it from breaking. |
-| `date` | Yes | `YYYY-MM-DD`. Use the date Juan Carlos gives you. If none, ask. Never use a future date for something that already happened. |
+| `date` | Yes | `YYYY-MM-DD`. Use the date Juan Carlos gives you. If none, ask. The site does **not** show this date to readers. It is only used to put the newest posts first and for the RSS feed and search engines. Because readers can't see when a post was written, put an "as of" date in the text for anything that can change. |
 | `description` | Yes | One or two sentences, **under 160 characters**, always in "double quotes". Plain-language summary. No hashtags. |
 | `tags` | Yes | One to three, in square brackets: `[Budget, Attendance]`. The **first tag** appears on the card, so make it the main topic. Use the tag list below. |
 | `image` | No | Cover image path, `/images/notes/file-name.jpg`. Only if Juan Carlos has a photo. Delete the line if none. |

@@ -53,14 +53,6 @@ const rootRelative = (href) => (/^([a-z][a-z0-9+.-]*:|\/|#|\?)/i.test(href) ? hr
 
 const absoluteUrl = (path) => (/^https?:\/\//i.test(path) ? path : `${SITE}${rootRelative(path)}`);
 
-const formatDate = (iso) =>
-  new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-    timeZone: "UTC",
-  });
-
 function truncate(text, max) {
   if (text.length <= max) return text;
   const cut = text.slice(0, max - 1);
@@ -190,7 +182,6 @@ function loadPosts() {
       title,
       description,
       date,
-      dateLabel: formatDate(date),
       updated,
       tags,
       image: data.image ? rootRelative(String(data.image)) : "",
@@ -367,7 +358,6 @@ function write(path, contents) {
 function card(post, { feature = false } = {}) {
   const meta = [
     post.tags[0] ? `<span>${esc(post.tags[0])}</span>` : "",
-    `<time datetime="${post.date}">${post.dateLabel}</time>`,
     post.draft ? "<span>Draft</span>" : "",
   ]
     .filter(Boolean)
@@ -378,7 +368,7 @@ function card(post, { feature = false } = {}) {
   return `<li class="post-card${feature ? " post-card--feature" : ""}${post.image ? "" : " post-card--text"}">
               ${image}
               <div class="post-card__body">
-                <p class="post-card__meta">${meta}</p>
+                ${meta ? `<p class="post-card__meta">${meta}</p>` : ""}
                 <${feature ? "h2" : "h3"}><a href="${post.url}">${esc(post.title)}</a></${feature ? "h2" : "h3"}>
                 ${post.description ? `<p class="post-card__desc">${esc(post.description)}</p>` : ""}
                 <a class="post-card__link" href="${post.url}">Read more <span aria-hidden="true">&rarr;</span></a>
@@ -524,7 +514,7 @@ function articlePage(post, others) {
             <p class="eyebrow">${eyebrow}</p>
             <h1>${esc(post.title)}</h1>
             <p class="post-meta">
-              By ${AUTHOR} &middot; <time datetime="${post.date}">${post.dateLabel}</time> &middot; ${post.minutes} min read${post.draft ? " &middot; Draft preview" : ""}
+              By ${AUTHOR} &middot; ${post.minutes} min read${post.draft ? " &middot; Draft preview" : ""}
             </p>
             ${cover}
           </header>

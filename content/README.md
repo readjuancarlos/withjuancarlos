@@ -28,7 +28,7 @@ Any post that still contains a `[VERIFY: ...]` note fails the build, so unconfir
 | Field | Required | Notes |
 | --- | --- | --- |
 | `title` | yes | Put it in double quotes. |
-| `date` | yes | `2026-12-05`. Newest first on the site. |
+| `date` | yes | `2026-12-05`. Not shown to readers. It sets the order (newest first) and feeds the RSS feed and search engines. |
 | `description` | no | Shows on cards and link previews. Defaults to the first paragraph. |
 | `tags` | no | The first tag shows on the post's card. |
 | `image` | no | Cover image on the post and cards. Also the photo on the generated share card (see below). |
