@@ -2336,11 +2336,11 @@ a {
   height: auto;
 }
 .post-body::after { content: ""; display: block; clear: both; }
-.post-card__image img[src$="/school-budget-80-percent.png"],
-.post-card__image img[src$="/school-funding-history-timeline.png"] {
+.post-card__image img[src$="/school-budget-80-percent-navy.png"],
+.post-card__image img[src$="/school-funding-history-timeline-navy.png"] {
   object-fit: contain;
   object-position: center;
-  background: #F9EFD9;
+  background: #102E52;
 }
 @media (max-width: 599px) {
   .post-body p:has(> img[src$="/budget-bars.jpg"]),

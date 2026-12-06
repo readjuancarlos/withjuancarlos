@@ -3,7 +3,7 @@ title: "The Promise Behind California’s School Funding"
 date: 2026-12-06
 description: "How funding equity, Proposition 13 and Proposition 98 shaped California schools, and why that history matters for Morongo families."
 tags: [School Funding, Explainer]
-image: /images/notes/school-funding-history-timeline.png
+image: /images/notes/school-funding-history-timeline-navy.png
 imageAlt: "School funding milestones: equalization in the 1970s, Proposition 13 in 1978 and Proposition 98 in 1988."
 ---
 
