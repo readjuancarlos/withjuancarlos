@@ -14,7 +14,7 @@ When Juan Carlos gives you notes, a transcript, an agenda, an article or report,
 
 ## What Board Notes covers
 
-The section's tagline is **"How it works. What it means. What we can do."** Every post should deliver on all three: explain how something works, say what it means for Morongo's kids and families, and end with something readers can do.
+The section's guiding idea is **"How it works. What it means. What we can do."** Every post should deliver on all three: explain how something works, say what it means for Morongo's kids and families, and end with something readers can do.
 
 Board Notes is **not** a diary of one district's meetings. Most posts help parents and neighbors understand how public education works, so they can take part with confidence. Expect these kinds of posts, roughly in this order of frequency:
 

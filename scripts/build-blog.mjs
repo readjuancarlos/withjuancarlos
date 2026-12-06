@@ -432,23 +432,17 @@ function blogIndex(posts, share) {
   return page({
     title: "Board Notes | Juan Carlos Pineiro · MUSD Area 5",
     description:
-      "How it works. What it means. What we can do. School boards and budgets, explained in plain English by Juan Carlos Pineiro, Morongo Unified School District Area 5 Trustee-Elect.",
+      "Plain-English notes on how our schools work, the decisions that shape them, and what they mean for Morongo families. By Juan Carlos Pineiro, Morongo Unified School District Area 5 Trustee-Elect.",
     path: "/notes/",
     share,
     bodyClass: "notes-page",
     main: `      <section class="blog-hero" aria-labelledby="blog-heading">
         <div class="wrap blog-hero__inner">
           <div class="blog-hero__copy">
-            <div class="ribbon ribbon--cream">
-              <svg class="ribbon__shape" viewBox="0 0 520 56" preserveAspectRatio="none" aria-hidden="true"><path d="M18 0 H502 L520 28 L502 56 H18 L0 28 Z" fill="currentColor" /></svg>
-              <span class="ribbon__label">School Board Trustee-Elect</span>
-            </div>
             <h1 id="blog-heading">Board Notes</h1>
-            <p class="blog-hero__tagline">How it works. What it means. What we can do.</p>
             <p class="blog-hero__lede">
-              School boards and budgets, explained in plain English, and what California news means for Morongo.
+              Plain-English notes on how our schools work, the decisions that shape them, and what they mean for Morongo families.
             </p>
-            <p class="blog-hero__district">Morongo Unified School District &middot; Area 5</p>
             <div class="blog-hero__actions">
               <a class="btn btn--cream" href="/updates/" data-signup-open>Get new posts by email</a>
               <a class="btn btn--on-navy" href="/notes/feed.xml">RSS</a>
@@ -597,7 +591,7 @@ function feed(posts) {
     <title>${esc(SITE_NAME)}</title>
     <link>${SITE}/notes/</link>
     <atom:link href="${SITE}/notes/feed.xml" rel="self" type="application/rss+xml" />
-    <description>How it works. What it means. What we can do. School boards and budgets, explained in plain English by Juan Carlos Pineiro, Morongo Unified School District Area 5 Trustee-Elect.</description>
+    <description>Plain-English notes on how our schools work, the decisions that shape them, and what they mean for Morongo families. By Juan Carlos Pineiro, Morongo Unified School District Area 5 Trustee-Elect.</description>
     <language>en-us</language>
 ${items}
   </channel>
