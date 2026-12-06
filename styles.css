@@ -2423,7 +2423,6 @@ a {
   aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: center 20%;
-  border-top: 3px solid var(--cream);
   box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
 }
 
@@ -2612,6 +2611,10 @@ a {
 
 .chapter--bridge {
   padding: 3.5rem 0;
+}
+
+.chapter--bridge .prose {
+  max-width: 40rem;
 }
 
 .chapter--bridge .prose p:last-child {
