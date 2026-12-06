@@ -21,7 +21,7 @@ Then voters approved Proposition 13 in 1978. It limited the basic property tax r
 
 These were different changes with lasting effects. One challenged unequal access to school resources. The other reshaped the revenue system that supported them.
 
-![](/images/notes/funding-foundation.jpg)
+![](/images/notes/funding-foundation-navy.jpg)
 
 ## A minimum funding promise
 

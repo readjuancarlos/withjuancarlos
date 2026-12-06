@@ -2324,14 +2324,14 @@ a {
 
 
 /* Small decorative accents in the two CSBA explainers. */
-.post-body p:has(> img[src$="/budget-bars.jpg"]),
-.post-body p:has(> img[src$="/funding-foundation.jpg"]) {
+.post-body p:has(> img[src$="/budget-bars-navy.jpg"]),
+.post-body p:has(> img[src$="/funding-foundation-navy.jpg"]) {
   float: right;
   width: min(34%, 14rem);
   margin: 0.4rem 0 1.25rem 1.75rem;
 }
-.post-body p:has(> img[src$="/budget-bars.jpg"]) img,
-.post-body p:has(> img[src$="/funding-foundation.jpg"]) img {
+.post-body p:has(> img[src$="/budget-bars-navy.jpg"]) img,
+.post-body p:has(> img[src$="/funding-foundation-navy.jpg"]) img {
   width: 100%;
   height: auto;
 }
@@ -2343,8 +2343,8 @@ a {
   background: #102E52;
 }
 @media (max-width: 599px) {
-  .post-body p:has(> img[src$="/budget-bars.jpg"]),
-  .post-body p:has(> img[src$="/funding-foundation.jpg"]) {
+  .post-body p:has(> img[src$="/budget-bars-navy.jpg"]),
+  .post-body p:has(> img[src$="/funding-foundation-navy.jpg"]) {
     float: none;
     width: 10rem;
     margin: 1.75rem auto;
