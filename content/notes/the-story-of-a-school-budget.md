@@ -23,7 +23,7 @@ That makes employee agreements an important part of understanding the budget. A 
 
 The useful question is straightforward: What does the full agreement cost this year, and what commitments carry into the next two years? Supporting staff and understanding those commitments belong in the same conversation.
 
-![](/images/notes/budget-bars.jpg)
+![](/images/notes/budget-bars-navy.jpg)
 
 ## Follow how services are funded
 
