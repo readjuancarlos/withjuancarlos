@@ -58,7 +58,7 @@ async function photoFor(photoPath) {
 }
 
 /** Returns { png: Buffer, hash: string }. `photoPath` is a local file path or empty. */
-export async function renderShareCard({ title: fullTitle, label = "School Board Trustee-Elect", photoPath = "" }) {
+export async function renderShareCard({ title: fullTitle, label = "School Board Member", photoPath = "" }) {
   // Keep very long titles inside the card.
   const title = fullTitle.length > 110 ? `${fullTitle.slice(0, 109).replace(/\s+\S*$/, "")}…` : fullTitle;
   const photo = await photoFor(photoPath);
@@ -208,16 +208,18 @@ export async function renderDefaultCard({ ribbon, slogan }) {
           display: "flex",
           flexDirection: "column",
           justifyContent: "center",
+          alignItems: "center",
           width: CARD_WIDTH - 600,
           height: CARD_HEIGHT,
-          paddingRight: 40,
+          paddingLeft: 30,
+          paddingRight: 30,
           boxSizing: "border-box",
           color: INK,
         },
         [
-          el("div", { display: "flex", flexDirection: "column", fontSize: 96, lineHeight: 0.98, textTransform: "uppercase", whiteSpace: "nowrap" }, [
-            line("Juan"),
-            line("Carlos"),
+          el("div", { display: "flex", flexDirection: "column", alignItems: "center", fontSize: 72, lineHeight: 0.98, textTransform: "uppercase", whiteSpace: "nowrap" }, [
+            line("Juan Carlos"),
+            line("Pineiro"),
           ]),
           el(
             "div",
@@ -253,7 +255,7 @@ export async function renderDefaultCard({ ribbon, slogan }) {
           ),
           el(
             "div",
-            { display: "flex", flexDirection: "column", fontSize: 72, lineHeight: 1, textTransform: "uppercase", whiteSpace: "nowrap" },
+            { display: "flex", flexDirection: "column", alignItems: "center", fontSize: 72, lineHeight: 1, textTransform: "uppercase", whiteSpace: "nowrap" },
             slogan.map((text) => line(text))
           ),
         ]

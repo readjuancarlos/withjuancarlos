@@ -1,11 +1,11 @@
 ---
 title: "Welcome to Board Notes: Why I’m Writing and What to Expect"
 date: 2026-12-06
-description: "Why I’m writing Board Notes, what you’ll find here, and why being open with you matters more now that I’m about to take a seat on the school board."
+description: "Why I’m writing Board Notes, what you’ll find here, and why being open with you matters now that I serve on the school board."
 tags: [Announcement, Community]
 ---
 
-I’m a parent who raised his hand. Soon, I’ll be sitting on the other side of the table, and I want to make sure that doesn’t change one thing: you should always be able to see what’s going on and understand why.
+I’m a parent who raised his hand. Now I sit on the other side of the table, and I want to make sure that doesn’t change one thing: you should always be able to see what’s going on and understand why.
 
 That’s what Board Notes is for.
 
@@ -33,7 +33,7 @@ The idea behind Board Notes fits in one line: **how it works, what it means, wha
 - **What the news means for us.** When something happens in Sacramento or Washington, I’ll try to say what it means for Morongo and what we can do about it.
 - **Things to watch for.** Good questions to ask, and warning signs worth noticing in an agenda or a budget.
 - **Opportunities.** Programs, funding, and ideas that have worked elsewhere, and ways for families to get involved.
-- **Local updates.** What’s on the agenda, how I’d vote and why, and what I’m hearing from families across our schools.
+- **Local updates.** What’s on the agenda, how I vote and why, and what I’m hearing from families across our schools.
 
 I manage budgets for a living, so expect me to keep asking the same question: what’s the real number, and who is it for?
 

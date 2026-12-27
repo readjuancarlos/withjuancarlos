@@ -3,8 +3,8 @@ title: "The Story of a School Budget"
 date: 2026-12-06
 description: "How school revenue, staff commitments, program funding and reserves connect to the support we can sustain for our kids."
 tags: [Budget, Explainer]
-shareImage: /images/share-trustee-elect.png
-shareImageAlt: "Juan Carlos Pineiro, School Board Trustee-Elect, Morongo Unified School District Area 5"
+shareImage: /images/share-school-board-member.png
+shareImageAlt: "Juan Carlos Pineiro, School Board Member, Morongo Unified School District Area 5"
 ---
 
 A school budget tells us what we can sustain for our kids. To understand it, we have to look beyond the total dollars coming in and ask what those dollars are already committed to doing. That was a central lesson I took from *Small District Budgets, Big Board Responsibilities* at the CSBA Annual Education Conference.

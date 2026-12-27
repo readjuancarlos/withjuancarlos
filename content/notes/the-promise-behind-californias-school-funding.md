@@ -3,8 +3,8 @@ title: "The Promise Behind California’s School Funding"
 date: 2026-12-06
 description: "How funding equity, Proposition 13 and Proposition 98 shaped California schools, and why that history matters for Morongo families."
 tags: [School Funding, Explainer]
-shareImage: /images/share-trustee-elect.png
-shareImageAlt: "Juan Carlos Pineiro, School Board Trustee-Elect, Morongo Unified School District Area 5"
+shareImage: /images/share-school-board-member.png
+shareImageAlt: "Juan Carlos Pineiro, School Board Member, Morongo Unified School District Area 5"
 ---
 
 Why does a decision in Sacramento matter so much to a classroom in Joshua Tree? California’s school funding system grew out of a long argument about fairness, taxes and the responsibility we share for public education. Learning that history at the CSBA Annual Education Conference helped me see today’s budget conversations more clearly.
