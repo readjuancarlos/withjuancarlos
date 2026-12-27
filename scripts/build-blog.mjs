@@ -17,9 +17,9 @@ import { analyticsTag } from "./lib/analytics.mjs";
 import { CARD_HEIGHT, CARD_WIDTH, renderShareCard } from "./lib/share-card.mjs";
 
 const SITE = "https://withjuancarlos.com";
-const SITE_NAME = "Juan Carlos | School Board Trustee-Elect";
+const SITE_NAME = "Juan Carlos | School Board Member";
 const AUTHOR = "Juan Carlos Pineiro";
-const DEFAULT_IMAGE = "/images/share-trustee-elect.png"; // 1200x630, used for the rest of the site
+const DEFAULT_IMAGE = "/images/share-school-board-member.png"; // 1200x630, used for the rest of the site
 const CONTENT_DIR = "content/notes";
 const INCLUDE_DRAFTS = process.env.INCLUDE_DRAFTS === "1";
 const HOME_COUNT = 3;
@@ -259,7 +259,7 @@ const DEFAULT_SHARE = {
   width: 1200,
   height: 630,
   type: "image/png",
-  alt: "Juan Carlos Pineiro, School Board Trustee-Elect, Morongo Unified School District Area 5",
+  alt: "Juan Carlos Pineiro, School Board Member, Morongo Unified School District Area 5",
 };
 
 // ---------- page shell ----------
@@ -422,7 +422,7 @@ function blogIndex(posts, share) {
   return page({
     title: "Board Notes | Juan Carlos Pineiro · MUSD Area 5",
     description:
-      "Plain-English notes on how our schools work, the decisions that shape them, and what they mean for Morongo families. By Juan Carlos Pineiro, Morongo Unified School District Area 5 Trustee-Elect.",
+      "Plain-English notes on how our schools work, the decisions that shape them, and what they mean for Morongo families. By Juan Carlos Pineiro, Morongo Unified School District Area 5 School Board Member.",
     path: "/notes/",
     share,
     bodyClass: "notes-page",
@@ -581,7 +581,7 @@ function feed(posts) {
     <title>${esc(SITE_NAME)}</title>
     <link>${SITE}/notes/</link>
     <atom:link href="${SITE}/notes/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Plain-English notes on how our schools work, the decisions that shape them, and what they mean for Morongo families. By Juan Carlos Pineiro, Morongo Unified School District Area 5 Trustee-Elect.</description>
+    <description>Plain-English notes on how our schools work, the decisions that shape them, and what they mean for Morongo families. By Juan Carlos Pineiro, Morongo Unified School District Area 5 School Board Member.</description>
     <language>en-us</language>
 ${items}
   </channel>
@@ -593,7 +593,7 @@ ${items}
 
 const posts = loadPosts();
 
-for (const post of posts) post.share = await shareFor(post, "School Board Trustee-Elect");
+for (const post of posts) post.share = await shareFor(post, "School Board Member");
 const indexShare = await shareFor({ title: "Board Notes", label: "Juan Carlos Pineiro" }, "Juan Carlos Pineiro");
 
 write("notes/index.html", blogIndex(posts, indexShare));

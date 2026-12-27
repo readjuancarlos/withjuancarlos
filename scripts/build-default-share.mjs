@@ -10,10 +10,10 @@
 import { writeFileSync } from "node:fs";
 import { renderDefaultCard } from "./lib/share-card.mjs";
 
-const FILE = "images/share-trustee-elect.png";
+const FILE = "images/share-school-board-member.png";
 
 const png = await renderDefaultCard({
-  ribbon: ["School Board", "Trustee-Elect"],
+  ribbon: ["School Board Member"],
   slogan: ["Keep Our", "Schools Open!"],
 });
 

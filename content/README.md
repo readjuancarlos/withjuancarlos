@@ -43,7 +43,7 @@ Any post that still contains a `[VERIFY: ...]` note fails the build, so unconfir
 
 ## Link previews (what shows when someone shares a post)
 
-Every post gets a share image automatically, so there is nothing to do for a normal post. The build draws a 1200x630 card: the title in white on campaign navy, a "School Board Trustee-Elect" label, and a photo on the right.
+Every post gets a share image automatically, so there is nothing to do for a normal post. The build draws a 1200x630 card: the title in white on navy, a "School Board Member" label, and a photo on the right.
 
 - No `image`: the photo is Juan Carlos's portrait.
 - Has `image` (uploaded to `images/notes/`): that picture is cropped to fit and used instead of the portrait.
@@ -55,7 +55,7 @@ The generated card's file name changes whenever the title or photo changes, so a
 - LinkedIn: [Post Inspector](https://www.linkedin.com/post-inspector/)
 - X, iMessage, Slack and others refresh on their own within a day or so.
 
-The Board Notes page and the rest of the site use `images/share-trustee-elect.png`. Regenerate it with `npm run share:default` (wording is at the top of `scripts/build-default-share.mjs`). Save it under a new file name each time so Facebook, X and LinkedIn do not keep showing the cached old picture.
+The Board Notes page and the rest of the site use `images/share-school-board-member.png`. Regenerate it with `npm run share:default` (wording is at the top of `scripts/build-default-share.mjs`). Save it under a new file name each time so Facebook, X and LinkedIn do not keep showing the cached old picture.
 
 ## If a post doesn't appear
 

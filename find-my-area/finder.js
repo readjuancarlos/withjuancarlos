@@ -30,14 +30,14 @@ class MusdDistrictFinder extends HTMLElement {
     this._exploreAreaNumber = null;
 
     /*
-      Current MUSD trustees as of September 2026.
+      Current MUSD trustees as of December 2026.
     */
     this.MUSD_TRUSTEES = {
       1: 'Melissa "Missy" Bond',
       2: 'Franklin "Pete" Wood',
       3: 'Bianca Stoker',
-      4: 'Christopher Curtis Claire',
-      5: 'Roberta Joanna Meyers'
+      4: 'Christopher Claire',
+      5: 'Juan Carlos Pineiro'
     };
 
     /*
@@ -52,30 +52,12 @@ class MusdDistrictFinder extends HTMLElement {
     this._suggestRequestId = 0;
     this._activeSuggestion = -1;
 
-    this.MUSD_2026 = {
-      electionDate: "November 3, 2026",
-
-      1: {
-        contest: "Member, Governing Board Area 1 - Short Term",
-        candidates: [
-          { name: "Vadim Altschuler", surname: "Altschuler" },
-          { name: 'Melissa "Missy" Bond', surname: "Bond" },
-          { name: "Ruben Rodriguez", surname: "Rodriguez" }
-        ]
-      },
-
-      2: { contest: null, candidates: [] },
-      3: { contest: null, candidates: [] },
-      4: { contest: null, candidates: [] },
-
-      5: {
-        contest: "Member, Governing Board Area 5",
-        candidates: [
-          { name: "Linda Hamilton", surname: "Hamilton" },
-          { name: "Roberta Joanna Meyers", surname: "Meyers" },
-          { name: "Juan Carlos Pineiro", surname: "Pineiro" }
-        ]
-      }
+    this.MUSD_NEXT_ELECTION = {
+      1: "November 2028",
+      2: "November 2028",
+      3: "November 2028",
+      4: "November 2030",
+      5: "November 2030"
     };
   }
 
@@ -616,8 +598,8 @@ class MusdDistrictFinder extends HTMLElement {
               <h1>Find Your Trustee Area</h1>
               <p class="intro">
                 Enter your home address to see your MUSD trustee area, current
-                trustee, 2026 candidates, and the other districts that
-                represent you.
+                trustee, next school board election, and the other districts
+                that represent you.
               </p>
             </div>
 
@@ -669,8 +651,8 @@ class MusdDistrictFinder extends HTMLElement {
                 </div>
 
                 <section class="candidates">
-                  <h3 id="candidateHeading">2026 candidates</h3>
-                  <ul class="candidate-list" id="candidateList"></ul>
+                  <h3 id="candidateHeading">Next MUSD election</h3>
+                  <ul class="candidate-list" id="candidateList" hidden></ul>
                   <p class="contest-meta" id="candidateNote"></p>
                 </section>
               </div>
@@ -1846,32 +1828,13 @@ class MusdDistrictFinder extends HTMLElement {
   }
 
   renderCandidates(areaNumber) {
-    const info = this.MUSD_2026[areaNumber];
+    const nextElection = this.MUSD_NEXT_ELECTION[areaNumber];
 
     this.candidateListEl.innerHTML = "";
-
-    if (!info?.contest) {
-      this.candidateHeadingEl.textContent = "2026 MUSD election";
-      this.candidateNoteEl.textContent =
-        "No MUSD trustee contest for this area is listed in the current November 3, 2026 candidate list.";
-      return;
-    }
-
-    this.candidateHeadingEl.textContent = "2026 candidates";
-
-    [...info.candidates]
-      .sort((a, b) =>
-        a.surname.localeCompare(b.surname, "en", { sensitivity: "base" })
-      )
-      .forEach(candidate => {
-        const li = document.createElement("li");
-        li.className = "candidate";
-        li.textContent = candidate.name;
-        this.candidateListEl.appendChild(li);
-      });
-
-    this.candidateNoteEl.textContent =
-      `${info.contest} · ${this.MUSD_2026.electionDate}`;
+    this.candidateHeadingEl.textContent = "Next MUSD election";
+    this.candidateNoteEl.textContent = nextElection
+      ? `This trustee area is next on the ballot in ${nextElection}.`
+      : "Next election date unavailable.";
   }
 
   renderLegislative(info) {

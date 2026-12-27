@@ -110,6 +110,7 @@ a {
   text-transform: uppercase;
   text-decoration: none;
   color: var(--ink);
+  white-space: nowrap;
 }
 
 .nav {
